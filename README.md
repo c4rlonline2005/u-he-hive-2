@@ -123,3 +123,4 @@ Yes. Enable the HiDPI option in the plugin's Settings panel, then restart the ho
 U He Hive 2 is developed and published by U-He. Windows is a trademark of Microsoft Corporation. VST is a trademark of Steinberg Media Technologies. All product names are used for identification only and remain the property of their respective owners.
 
 <!-- m:5f13a95a64 -->
+
